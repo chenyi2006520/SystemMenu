@@ -1,3 +1,5 @@
+
+
 # ASP.NET CORE WebApi接口示例
 
 > 创建ASP.NET CORE API项目数据库访问自行百度,数据库结构参考文档就行，结构都类似，
@@ -38,7 +40,7 @@
         public string href { get; set; }
 
         /// <summary>
-        /// 链接
+        /// 链接打开方式
         /// </summary>
         public string target { get; set; }
         /// <summary>
